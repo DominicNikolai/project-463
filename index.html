@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -7,25 +7,17 @@
     <meta name="google" content="notranslate" />
     <link rel="shortcut icon" href="assets/favicon.webp" type="image/x-icon" />
     <link rel="stylesheet" href="style.css" />
-    <script type="module" src="https://cdnjs.cloudflare.com/ajax/libs/css-doodle/0.4.1/css-doodle.min.js"></script>
+    <script
+      type="module"
+      src="https://cdnjs.cloudflare.com/ajax/libs/css-doodle/0.4.1/css-doodle.min.js"
+    ></script>
     <script type="module" src="script.js"></script>
   </head>
   <body>
-
-<css-doodle>
-  :doodle {
-    @size: 100vmax;
-    background-blend-mode: difference; 
-    filter: hue-rotate(-10deg);
-    background: @multi(150,
-      repeating-linear-gradient(
-        @r(360deg),
-        @multi(150, (
-          @pick(blue, #fff) calc(@n() * 20vmin)
-        ))
-      )
-    );
-  }
-</css-doodle>
+    <css-doodle>
+      :doodle { @size: 100vmax; background-blend-mode: difference; filter:
+      hue-rotate(-10deg); background: @multi(150, repeating-linear-gradient(
+      @r(360deg), @multi(150, ( @pick(blue, #fff) calc(@n() * 20vmin) )) ) ); }
+    </css-doodle>
   </body>
 </html>
